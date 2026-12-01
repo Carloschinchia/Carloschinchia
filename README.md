@@ -1,16 +1,14 @@
+ <div align="center">
 
-<div align="center">
+<img src="./assets/carlos-red-nexus.gif" width="100%" alt="CARLOS.exe - Red Nexus">
 
-<img
-src="./assets/carlos-red-nexus.gif"
-width="100%"
-alt="CARLOS.exe - Futuristic Gaming Background"
-/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2500&pause=900&color=FF3030&center=true&vCenter=true&width=700&lines=SYSTEM+ONLINE;GAMER+%7C+DEVELOPER+%7C+ANIME+LOVER;THE+FUTURE+IS+WRITTEN+IN+CODE" alt="Animated introduction">
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2500&pause=900&color=FF3030&center=true&vCenter=true&width=700&lines=SYSTEM+ONLINE;GAMER+%7C+DEVELOPER+%7C+ANIME+LOVER;THE+FUTURE+IS+WRITTEN+IN+CODE"
-alt="Animated text">
+<img src="https://img.shields.io/badge/STATUS-ONLINE-990000?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/CLASS-DEVELOPER-181818?style=for-the-badge">
+<img src="https://img.shields.io/badge/LOCATION-COLOMBIA-990000?style=for-the-badge">
 
 </div>
 
@@ -100,29 +98,27 @@ Mi objetivo es crecer como desarrollador de software y algún día crear mis pro
 
 API REST enfocada en la gestión de contactos, operaciones backend y conexión con bases de datos.
 
-[Ver proyecto en GitHub](https://github.com/TU_USUARIO/contacts-api)
-
 ### 🚀 TaskFlow API
 
 **Technologies:** Laravel · PHP · SQL
 
 Proyecto de aprendizaje enfocado en la gestión de usuarios, proyectos y tareas.
 
-[Explorar mis repositorios](https://github.com/TU_USUARIO?tab=repositories)
+[Explore my GitHub repositories](https://github.com/)
 
 ---
 
-## 📊 GITHUB STATISTICS
+## 📊 DEVELOPER STATUS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=transparent&hide_border=true&title_color=ff3030&icon_color=ff3030&text_color=cccccc&rank_icon=github" width="49%" alt="GitHub statistics">
+<img src="https://img.shields.io/badge/DEVELOPER-IN%20PROGRESS-990000?style=for-the-badge&logo=github">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=transparent&hide_border=true&title_color=ff3030&text_color=cccccc" width="49%" alt="Most used programming languages">
+<img src="https://img.shields.io/badge/FOCUS-BACKEND-181818?style=for-the-badge&logo=dotnet">
 
-<br>
+<img src="https://img.shields.io/badge/LEARNING-GAME%20DEVELOPMENT-181818?style=for-the-badge&logo=unity">
 
-<img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=dark&hide_border=true&background=00000000&ring=ff3030&fire=ff3030&currStreakLabel=ff3030" width="90%" alt="GitHub contribution streak">
+<img src="https://img.shields.io/badge/BUILDING-MY%20FUTURE-990000?style=for-the-badge">
 
 </div>
 
