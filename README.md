@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner-animado.svg" width="100%" alt="CARLOS.exe - The Dark Side of Code">
+<img src="./banner-animado_1.svg" width="100%" alt="CARLOS.exe - The Dark Side of Code">
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2500&pause=900&color=FF3030&center=true&vCenter=true&width=700&lines=SYSTEM+ONLINE;Estudiante+de+ADSO+%7C+SENA;Laravel+%C2%B7+C%23+%C2%B7+Flutter+%C2%B7+Unity;El+futuro+se+escribe+en+c%C3%B3digo" alt="Animated introduction">
 
