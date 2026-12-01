@@ -1,20 +1,15 @@
 
 <div align="center">
 
-<img
-src="https://raw.githubusercontent.com/Carloschinchia/Carloschinchia/main/assets/carlos-red-nexus.gif"
-width="100%"
-alt="CARLOS.exe RED NEXUS"
-/>
+<img src="./assets/carlos-red-nexus.gif" width="100%" alt="CARLOS.exe - Red Nexus">
 
 <br>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2500&pause=900&color=FF3030&center=true&vCenter=true&width=700&lines=SYSTEM+ONLINE;GAMER+%7C+DEVELOPER+%7C+ANIME+LOVER;THE+FUTURE+IS+WRITTEN+IN+CODE" alt="Animated introduction">
 
-</div>
+<br>
 
-
-<img src="https://img.shields.io/badge/STATUS-ONLINE-990000?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/STATUS-ONLINE-990000?style=for-the-badge&logo=github&logoColor=white">
 <img src="https://img.shields.io/badge/CLASS-DEVELOPER-181818?style=for-the-badge">
 <img src="https://img.shields.io/badge/LOCATION-COLOMBIA-990000?style=for-the-badge">
 
@@ -57,8 +52,6 @@ Mi objetivo es crecer como desarrollador de software y algún día crear mis pro
 
 ### GAME • CODE • CREATE • REPEAT
 
-<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="280" alt="Coding animation">
-
 **GAMING | ANIME | TECHNOLOGY | DEVELOPMENT**
 
 </div>
@@ -75,7 +68,7 @@ Mi objetivo es crecer como desarrollador de software y algún día crear mis pro
 
 ### WEB DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Web development technologies">
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Web technologies">
 
 ### DATABASES & TOOLS
 
@@ -112,7 +105,13 @@ API REST enfocada en la gestión de contactos, operaciones backend y conexión c
 
 Proyecto de aprendizaje enfocado en la gestión de usuarios, proyectos y tareas.
 
-[Explore my GitHub repositories](https://github.com/)
+<div align="center">
+
+<a href="https://github.com/Carloschinchia?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-MY%20PROJECTS-990000?style=for-the-badge&logo=github">
+</a>
+
+</div>
 
 ---
 
@@ -120,11 +119,11 @@ Proyecto de aprendizaje enfocado en la gestión de usuarios, proyectos y tareas.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/DEVELOPER-IN%20PROGRESS-990000?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/DEVELOPER-IN%20PROGRESS-990000?style=for-the-badge">
 
-<img src="https://img.shields.io/badge/FOCUS-BACKEND-181818?style=for-the-badge&logo=dotnet">
+<img src="https://img.shields.io/badge/FOCUS-BACKEND-181818?style=for-the-badge">
 
-<img src="https://img.shields.io/badge/LEARNING-GAME%20DEVELOPMENT-181818?style=for-the-badge&logo=unity">
+<img src="https://img.shields.io/badge/LEARNING-GAME%20DEVELOPMENT-181818?style=for-the-badge">
 
 <img src="https://img.shields.io/badge/BUILDING-MY%20FUTURE-990000?style=for-the-badge">
 
