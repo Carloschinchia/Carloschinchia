@@ -1,12 +1,11 @@
- <div align="center">
+
+<div align="center">
 
 <img src="./assets/carlos-red-nexus.gif" width="100%" alt="CARLOS.exe - Red Nexus">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2500&pause=900&color=FF3030&center=true&vCenter=true&width=700&lines=SYSTEM+ONLINE...;WELCOME+TO+MY+DIGITAL+UNIVERSE;GAMER+%7C+DEVELOPER+%7C+ANIME+LOVER;THE+FUTURE+IS+WRITTEN+IN+CODE" alt="Texto animado">
-
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&style=for-the-badge&color=990000&label=PROFILE+VISITORS">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2500&pause=900&color=FF3030&center=true&vCenter=true&width=700&lines=SYSTEM+ONLINE;GAMER+%7C+DEVELOPER+%7C+ANIME+LOVER;THE+FUTURE+IS+WRITTEN+IN+CODE" alt="Animated introduction">
 
 </div>
 
