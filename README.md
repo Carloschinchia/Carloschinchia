@@ -1,88 +1,106 @@
-# 🔴 CARLOS.exe | SYSTEM ONLINE
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:050505,35:300000,70:990000,100:ff2020&text=CARLOS.exe&fontSize=75&fontColor=ffffff&fontAlignY=45&animation=twinkling&stroke=ff3030&strokeWidth=2&desc=THE%20DARK%20SIDE%20OF%20CODE&descSize=20&descAlignY=62" width="100%" alt="CARLOS.exe banner">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:650000,100:ff2020&height=220&section=header&text=CARLOS.exe&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BEYOND%20THE%20CODE&descAlignY=58&descSize=20" width="100%">
-
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2500&pause=900&color=FF3030&center=true&vCenter=true&width=650&lines=WELCOME+TO+MY+WORLD;SOFTWARE+DEVELOPER;GAMER+%7C+ANIME+%7C+TECHNOLOGY;CREATING+MY+OWN+UNIVERSE" alt="Animated typing">
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=2500&pause=800&color=FF3030&center=true&vCenter=true&width=700&lines=INITIALIZING+CARLOS.exe...;WELCOME+TO+MY+DIGITAL+UNIVERSE;GAMER+%7C+DEVELOPER+%7C+ANIME+LOVER;CREATING+THE+FUTURE+WITH+CODE" alt="Animated introduction">
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&style=for-the-badge&color=red&label=PROFILE+VIEWS">
+<img src="https://img.shields.io/badge/STATUS-ONLINE-ff2020?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/LOCATION-COLOMBIA-111111?style=for-the-badge">
+<img src="https://komarev.com/ghpvc/?username=TU_USUARIO&style=for-the-badge&color=990000&label=VISITORS">
 
 </div>
 
 ---
 
-## ⚔️ ABOUT ME
+## ⚔️ CHARACTER PROFILE
 
 ```yaml
 Name: Carlos
+Alias: CARLOS.exe
+Class: Software Developer
 Country: Colombia
 Education: ADSO - SENA
-Role: Developer in Progress
-Interests:
-  - Programming
+
+Main interests:
   - Gaming
   - Anime & Manga
+  - Programming
   - Game Development
   - Technology
-Goal: Build something extraordinary
+
+Current mission: Become a professional developer
 ```
 
-Soy Carlos, estudiante de Análisis y Desarrollo de Software. Me gusta la tecnología, los videojuegos, el anime y descubrir nuevas formas de crear cosas mediante la programación.
+Soy Carlos, estudiante de Análisis y Desarrollo de Software. Me gusta la tecnología, los videojuegos, el anime y descubrir nuevas formas de crear cosas.
 
-Estoy construyendo mi camino como desarrollador, aprendiendo y trabajando en proyectos que me permitan mejorar cada día.
+Actualmente estoy aprendiendo y desarrollando proyectos para convertir mis conocimientos en habilidades reales.
 
-## 🎮 WELCOME TO MY WORLD
+> "I don't just play in virtual worlds. One day, I'll create them."
 
-<div align="center">
-
-<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="300">
-
-### GAME • CODE • CREATE • REPEAT
-
-</div>
-
-## 💻 MY TECH ARSENAL
+## 🎮 MY UNIVERSE
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,dart,flutter,html,css,js,mysql,git,github,unity&theme=dark" width="100%">
+<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="300" alt="Programming animation">
+
+### CODE IS MY WEAPON. CREATIVITY IS MY POWER.
+
+**GAMING | ANIME | TECHNOLOGY | DEVELOPMENT**
 
 </div>
 
-## 🔥 MY CURRENT MISSIONS
+## 💻 TECHNOLOGY INVENTORY
+
+<div align="center">
+
+### PROGRAMMING & BACKEND
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,dart,flutter&theme=dark" alt="Programming technologies">
+
+### WEB DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Web technologies">
+
+### DATABASES & TOOLS
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,visualstudio,androidstudio,unity&theme=dark" alt="Development tools">
+
+</div>
+
+## 🔥 ACTIVE MISSIONS
 
 | Mission | Status |
 |---|---|
-| C# & .NET | Learning |
-| Laravel & PHP | Building APIs |
-| Flutter & Dart | Learning |
-| Unity | Exploring |
-| SQL & Databases | Improving |
+| C# and .NET | Learning |
+| Laravel and PHP | Building APIs |
+| Flutter and Dart | Learning mobile development |
+| Unity | Exploring game development |
+| SQL and MySQL | Practicing databases |
+| Software Architecture | Improving |
 
-## 🩸 MY PROJECTS
+## 🩸 FEATURED PROJECTS
 
 <div align="center">
 
 <a href="https://github.com/TU_USUARIO/contacts-api">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=TU_USUARIO&repo=contacts-api&theme=dark&hide_border=true&bg_color=090909&title_color=ff3030&icon_color=ff3030" alt="Contacts API">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=TU_USUARIO&repo=contacts-api&theme=transparent&hide_border=true&title_color=ff3030&icon_color=ff3030" alt="Contacts API project">
 </a>
 
 </div>
 
-## 📊 GITHUB STATISTICS
+**Contacts API:** Proyecto backend desarrollado con Laravel y PHP, enfocado en API REST, gestión de contactos y bases de datos.
+
+## 📊 PLAYER STATISTICS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=dark&hide_border=true&bg_color=090909&title_color=ff3030&icon_color=ff3030" width="49%" alt="GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=transparent&hide_border=true&title_color=ff3030&icon_color=ff3030&text_color=cccccc&rank_icon=github" width="49%" alt="GitHub statistics">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=dark&hide_border=true&bg_color=090909&title_color=ff3030" width="49%" alt="Most used languages">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=transparent&hide_border=true&title_color=ff3030&text_color=cccccc" width="49%" alt="Most used languages">
 
-<img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=dark&hide_border=true&background=090909&ring=ff3030&fire=ff3030&currStreakLabel=ff3030" width="90%" alt="Contribution streak">
+<img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=dark&hide_border=true&background=00000000&ring=ff3030&fire=ff3030&currStreakLabel=ff3030" width="90%" alt="GitHub contribution streak">
 
 </div>
 
@@ -90,12 +108,12 @@ Estoy construyendo mi camino como desarrollador, aprendiendo y trabajando en pro
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2020,50:650000,100:050505&height=120&section=footer" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2020,50:650000,100:050505&height=150&section=footer&animation=twinkling" width="100%" alt="Animated footer">
 
-### 「 THE JOURNEY HAS JUST BEGUN 」
+### ☠️ THE JOURNEY HAS JUST BEGUN.
 
-**CARLOS.exe | LEVEL UP EVERY DAY**
+`CARLOS.exe — SYSTEM ONLINE`
 
-`GAME OVER? NEVER. LEVEL UP.`
+**GAME OVER? NEVER. LEVEL UP.**
 
 </div>
