@@ -1,11 +1,16 @@
 
 <div align="center">
 
-<img src="./assets/carlos-red-nexus.gif" width="100%" alt="CARLOS.exe - Red Nexus">
+<img
+src="./assets/carlos-red-nexus.gif"
+width="100%"
+alt="CARLOS.exe - Futuristic Gaming Background"
+/>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2500&pause=900&color=FF3030&center=true&vCenter=true&width=700&lines=SYSTEM+ONLINE;GAMER+%7C+DEVELOPER+%7C+ANIME+LOVER;THE+FUTURE+IS+WRITTEN+IN+CODE" alt="Animated introduction">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2500&pause=900&color=FF3030&center=true&vCenter=true&width=700&lines=SYSTEM+ONLINE;GAMER+%7C+DEVELOPER+%7C+ANIME+LOVER;THE+FUTURE+IS+WRITTEN+IN+CODE"
+alt="Animated text">
 
 </div>
 
