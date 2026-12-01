@@ -1,108 +1,106 @@
-# ⚔️ DANIEL.exe | BEYOND THE CODE
+# 🔴 CARLOS.exe — SYSTEM ONLINE
 
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:650000,100:bd1717&height=220&section=header&text=DANIEL.exe&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BEYOND%20THE%20CODE&descAlignY=58&descSize=18" width="100%"/>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=260&color=0:050505,50:8B0000,100\:FF2020&text=CARLOS.exe&fontColor=ffffff&fontSize=75&fontAlignY=50&animation=fadeIn&stroke=FF2020&strokeWidth=2](https://capsule-render.vercel.app/api?type=venom\&height=260\&color=0:050505,50:8B0000,100\:FF2020\&text=CARLOS.exe\&fontColor=ffffff\&fontSize=75\&fontAlignY=50\&animation=fadeIn\&stroke=FF2020\&strokeWidth=2)"/>
 
-### `Building my own world, one line of code at a time.`
+\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
+\<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=21&duration=2800&pause=900&color=FF3030&center=true&vCenter=true&width=650&lines=WELCOME+TO+MY+WORLD;SOFTWARE+DEVELOPER+IN+PROGRESS;GAMER+%7C+ANIME+%7C+TECHNOLOGY;BUILDING+MY+OWN+UNIVERSE](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=700\&size=21\&duration=2800\&pause=900\&color=FF3030\&center=true\&vCenter=true\&width=650\&lines=WELCOME+TO+MY+WORLD;SOFTWARE+DEVELOPER+IN+PROGRESS;GAMER+%7C+ANIME+%7C+TECHNOLOGY;BUILDING+MY+OWN+UNIVERSE)..." />
+\</a>
 
-**Software Developer in Progress | Gamer | Anime Enthusiast**
+\<img src="[https://komarev.com/ghpvc/?username=TU_USUARIO&style=for-the-badge&color=8B0000&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=TU_USUARIO\&style=for-the-badge\&color=8B0000\&label=PROFILE+VIEWS)"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/TU_USUARIO)
-[![Colombia](https://img.shields.io/badge/From-Colombia-red?style=for-the-badge)](#)
-
-</div>
-
----
-
-## 🩸 WHO AM I?
-
-Soy un estudiante de **Análisis y Desarrollo de Software (ADSO)** apasionado por la tecnología, la programación y la creación de cosas nuevas.
-
-Actualmente estoy construyendo mi camino como desarrollador, aprendiendo diferentes tecnologías y convirtiendo ideas en proyectos reales.
-
-No busco solamente aprender a programar. Quiero crear aplicaciones, desarrollar videojuegos y construir cosas que dejen huella.
-
-> *"The only limit is the one you refuse to challenge."*
-
-## ⚡ MY ARSENAL
-
-### Programming & Development
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-
-### Web & Database
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black)
-
-## 🎮 BEYOND PROGRAMMING
-
-- 🎮 Gaming: videojuegos, exploración y mundos abiertos.
-- ⚔️ Anime & Manga: historias, personajes y universos extraordinarios.
-- 🕹️ Game Development: aprendiendo Unity y C#.
-- 💻 Technology: siempre buscando aprender algo nuevo.
-- 🚀 Personal growth: mejorando una línea de código a la vez.
-
-## 🔥 CURRENT MISSIONS
-
-| Mission | Status |
-|---|---|
-| Mastering C# and .NET | 🟡 In progress |
-| Building APIs with Laravel | 🟡 In progress |
-| Learning Flutter & Dart | 🟡 In progress |
-| Exploring Unity Game Development | 🟡 In progress |
-| Improving software architecture | 🟡 In progress |
-
-## 🏆 PROJECTS & CREATIONS
-
-### 🩸 contacts-api
-API REST desarrollada con Laravel y PHP. Un proyecto para fortalecer mis conocimientos en backend, bases de datos y arquitectura de software.
-
-### ⚙️ TaskFlow API
-Proyecto de aprendizaje enfocado en la gestión de proyectos, usuarios y tareas.
-
-### 📱 Flutter Experiments
-Prácticas de desarrollo móvil con Dart, widgets, interfaces y navegación entre pantallas.
-
-*More projects are coming...*
-
-## 📊 GITHUB STATISTICS
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=dark&hide_border=true&title_color=ff3333&icon_color=ff3333&bg_color=090909" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=dark&hide_border=true&title_color=ff3333&bg_color=090909" />
-
-<img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=dark&hide_border=true&background=090909&ring=ff3333&fire=ff3333&currStreakLabel=ff3333" width="100%"/>
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+## ⚔️ PLAYER PROFILE
 
-### ☠️ THIS IS ONLY THE BEGINNING.
+```yaml
+Name: Carlos
+Class: Software Developer
+Location: Colombia 🇨🇴
+Education: ADSO - SENA
+Status: Leveling Up
+Main Quest: Become a great developer
+Side Quests:
+  - Game Development
+  - Anime & Manga
+  - Gaming
+  - Technology
+```
 
-*Every expert was once a beginner.*
+Soy Carlos, estudiante de Análisis y Desarrollo de Software. Me apasiona la tecnología, programar, descubrir nuevos mundos en los videojuegos y aprender a crear mis propias aplicaciones.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bd1717,50:650000,100:090909&height=120&section=footer" width="100%"/>
+Mi objetivo es convertir ideas en proyectos reales y algún día desarrollar mis propios videojuegos.
 
-**DANIEL.exe © 2026**
+## 🎮 MY WORLD
 
-</div>
+\<div align="center">
+
+\<img width="48%" src="[https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif](https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif)"/>
+\<img width="48%" src="[https://media.giphy.com/media/1ynCEtlgMPAeNAqdnu/giphy.gif](https://media.giphy.com/media/1ynCEtlgMPAeNAqdnu/giphy.gif)"/>
+
+### GAMES • ANIME • CODE • TECHNOLOGY
+
+\</div>
+
+## 💻 MY WEAPONS — TECH STACK
+
+\<div align="center">
+
+\<img src="[https://skillicons.dev/icons?i=cs,dotnet,php,laravel,dart,flutter,html,css,js,mysql,git,github,vscode,visualstudio,unity&theme=dark](https://skillicons.dev/icons?i=cs,dotnet,php,laravel,dart,flutter,html,css,js,mysql,git,github,vscode,visualstudio,unity\&theme=dark)" />
+
+\</div>
+
+## 🔥 ACTIVE MISSIONS
+
+| Mission                  | Progress               |
+| ------------------------ | ---------------------- |
+| C# & .NET                | Learning               |
+| Laravel & PHP            | Building APIs          |
+| Flutter & Dart           | Developing mobile apps |
+| Unity & Game Development | Exploring              |
+| SQL & Databases          | Improving              |
+
+## 🩸 MY PROJECTS
+
+\<div align="center">
+
+\<a href="[https://github.com/TU_USUARIO](https://github.com/TU_USUARIO)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=TU_USUARIO&repo=contacts-api&theme=dark&hide_border=true&bg_color=090909&title_color=ff3030&icon_color=ff3030](https://github-readme-stats.vercel.app/api/pin/?username=TU_USUARIO\&repo=contacts-api\&theme=dark\&hide_border=true\&bg_color=090909\&title_color=ff3030\&icon_color=ff3030)"/> \</a>
+
+\</div>
+
+## 📊 PLAYER STATISTICS
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=dark&hide_border=true&bg_color=090909&title_color=ff3030&icon_color=ff3030&text_color=ffffff](https://github-readme-stats.vercel.app/api?username=TU_USUARIO\&show_icons=true\&theme=dark\&hide_border=true\&bg_color=090909\&title_color=ff3030\&icon_color=ff3030\&text_color=ffffff)"/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=dark&hide_border=true&bg_color=090909&title_color=ff3030&text_color=ffffff](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO\&layout=compact\&theme=dark\&hide_border=true\&bg_color=090909\&title_color=ff3030\&text_color=ffffff)"/>
+
+\<img width="90%" src="[https://streak-stats.demolab.com?user=TU_USUARIO&theme=dark&hide_border=true&background=090909&ring=ff3030&fire=ff3030&currStreakLabel=ff3030](https://streak-stats.demolab.com?user=TU_USUARIO\&theme=dark\&hide_border=true\&background=090909\&ring=ff3030\&fire=ff3030\&currStreakLabel=ff3030)"/>
+
+\</div>
+
+## 🐍 CONTRIBUTION SNAKE
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/TU_USUARIO/TU_USUARIO/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/TU_USUARIO/TU_USUARIO/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution Snake"/>
+
+\</div>
+
+---
+
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FF2020,50:8B0000,100:050505&height=130&section=footer&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0\:FF2020,50:8B0000,100:050505\&height=130\&section=footer\&animation=fadeIn)"/>
+
+### 「 THE JOURNEY HAS JUST BEGUN 」
+
+**CARLOS.exe | 2026**
+
+`GAME OVER? NEVER. LEVEL UP.`
+
+\</div>
