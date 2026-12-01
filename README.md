@@ -1,10 +1,18 @@
- <div align="center">
 
-<img src="./assets/carlos-red-nexus.gif" width="100%" alt="CARLOS.exe - Red Nexus">
+<div align="center">
+
+<img
+src="https://raw.githubusercontent.com/Carloschinchia/Carloschinchia/main/assets/carlos-red-nexus.gif"
+width="100%"
+alt="CARLOS.exe RED NEXUS"
+/>
+
+<br>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2500&pause=900&color=FF3030&center=true&vCenter=true&width=700&lines=SYSTEM+ONLINE;GAMER+%7C+DEVELOPER+%7C+ANIME+LOVER;THE+FUTURE+IS+WRITTEN+IN+CODE" alt="Animated introduction">
 
-<br>
+</div>
+
 
 <img src="https://img.shields.io/badge/STATUS-ONLINE-990000?style=for-the-badge&logo=github">
 <img src="https://img.shields.io/badge/CLASS-DEVELOPER-181818?style=for-the-badge">
