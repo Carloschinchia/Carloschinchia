@@ -111,8 +111,8 @@ API para gestionar usuarios, proyectos y tareas, con relaciones entre entidades.
 
 <div align="center">
 
-<img src="./profile-summary-card-output/radical/3-stats.svg" width="49%" alt="GitHub stats">
-<img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="49%" alt="Most used languages">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Carloschinchia&theme=github_dark" width="49%" alt="GitHub stats">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Carloschinchia&theme=github_dark" width="49%" alt="Most used languages">
 
 <br>
 
