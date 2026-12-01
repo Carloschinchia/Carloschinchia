@@ -111,8 +111,8 @@ API para gestionar usuarios, proyectos y tareas, con relaciones entre entidades.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Carloschinchia&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FF3030&icon_color=FF3030&text_color=FFFFFF&ring_color=FF3030" alt="GitHub stats">
-<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Carloschinchia&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FF3030&text_color=FFFFFF" alt="Top languages">
+<img src="./profile-summary-card-output/radical/3-stats.svg" width="49%" alt="GitHub stats">
+<img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="49%" alt="Most used languages">
 
 <br>
 
